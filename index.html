@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Hero -->
+    <section class="hero">
+        <h1>TaskFlow</h1>
+        <p>Organize your tasks, stay focused, and boost productivity with TaskFlow.</p>
+        <a href="#" class="btn">Get Started</a>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Features</h2>
+            <div class="feature-grid">
+                <div class="feature hidden">
+                    <img src="https://img.icons8.com/ios-filled/50/000000/flash-on.png" />
+                    <h3>Fast & Simple</h3>
+                    <p>Quickly create and manage tasks with ease.</p>
+                </div>
+                <div class="feature hidden">
+                    <img src="https://img.icons8.com/ios-filled/50/000000/checkmark.png" />
+                    <h3>Stay Organized</h3>
+                    <p>Track progress and never miss a deadline.</p>
+                </div>
+                <div class="feature hidden">
+                    <img src="https://img.icons8.com/ios-filled/50/000000/conference-call.png" />
+                    <h3>Collaborate</h3>
+                    <p>Work with your team in real-time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="reviews">
+        <div class="container">
+            <h2>What Our Users Say</h2>
+            <div class="review-grid">
+                <div class="review hidden">
+                    <p>“TaskFlow changed the way I work! My productivity doubled.”</p>
+                    <strong>- Sarah</strong>
+                </div>
+                <div class="review hidden">
+                    <p>“The best task manager I’ve ever used. Simple and powerful.”</p>
+                    <strong>- James</strong>
+                </div>
+                <div class="review hidden">
+                    <p>“Collaboration with my team is so smooth now.”</p>
+                    <strong>- Aisha</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing">
+        <div class="container">
+            <h2>Pricing</h2>
+            <div class="pricing-grid">
+                <div class="price hidden">
+                    <h3>Free</h3>
+                    <strong>$0</strong>
+                    <p>Basic features for individuals.</p>
+                </div>
+                <div class="price hidden">
+                    <h3>Pro</h3>
+                    <strong>$9/mo</strong>
+                    <p>Advanced tools for professionals.</p>
+                </div>
+                <div class="price hidden">
+                    <h3>Team</h3>
+                    <strong>$29/mo</strong>
+                    <p>Collaboration features for teams.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Contact us at: support@taskflow.com</p>
+        <p>
+            <a href="#">Facebook</a> |
+            <a href="#">Twitter</a> |
+            <a href="#">LinkedIn</a>
+        </p>
+    </footer>
+
+    <!-- JS for Scroll Animation -->
+    <script>
+        const elements = document.querySelectorAll('.hidden');
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        elements.forEach(el => observer.observe(el));
+    </script>
+</body>
+
+</html>
